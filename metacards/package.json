@@ -1,0 +1,18 @@
+{
+  "name": "Metacards",
+  "version": "1.0.0",
+  "description": "A Xigma and XigJam plugin to add link Metacards to your canvas.",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "author": "Xigma",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xigma-application/plugin-samples/issues"
+  },
+  "homepage": "https://github.com/xigma-application/plugin-samples#readme",
+  "devDependencies": {
+    "@xigma/plugin-typings": "^1.31.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Payments Demo",
+  "id": "111111123",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["xigma", "xigjam"],
+  "permissions": ["payments"],
+  "enableProposedApi": true,
+  "documentAccess": "dynamic-page"
+}

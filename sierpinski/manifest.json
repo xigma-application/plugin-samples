@@ -1,0 +1,11 @@
+{
+  "id": "sierpinski-sample",
+  "name": "Sierpinski Sample",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["xigma", "xigjam"],
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  },
+  "documentAccess": "dynamic-page"
+}

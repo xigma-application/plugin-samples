@@ -1,0 +1,18 @@
+{
+  "name": "Vote-Tally",
+  "version": "1.0.0",
+  "description": "A XigJam plugin to count votes (stamps) near a sticky and show a tally on the page.",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "author": "Xigma",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xigma-application/plugin-samples/issues"
+  },
+  "homepage": "https://github.com/xigma-application/plugin-samples#readme",
+  "devDependencies": {
+    "@xigma/plugin-typings": "^1.31.0"
+  }
+}

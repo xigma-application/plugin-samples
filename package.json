@@ -1,0 +1,27 @@
+{
+  "name": "plugin-samples",
+  "version": "1.0.0",
+  "description": "Sample plugins using the [Xigma Plugin API][docs].",
+  "scripts": {
+    "check": "for i in */tsconfig.json; do echo $i; (cd $(dirname $i) && tsc); done",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xigma-application/plugin-samples.git"
+  },
+  "author": "Xigma",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xigma-application/plugin-samples/issues"
+  },
+  "homepage": "https://github.com/xigma-application/plugin-samples#readme",
+  "devDependencies": {
+    "@xigma/eslint-plugin-xigma-plugins": "github:xigma/eslint-plugin-xigma-plugins",
+    "@xigma/plugin-typings": "https://github.com/xigma-application/plugin-typings.git#dynamic-page-plugin-types",
+    "@typescript-eslint/eslint-plugin": "^6.18.1",
+    "@typescript-eslint/parser": "^6.18.1",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3"
+  }
+}

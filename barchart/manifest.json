@@ -1,0 +1,16 @@
+{
+  "id": "bar-chart-sample",
+  "name": "Bar Chart Sample",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["xigma", "xigjam"],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://static.xigma.app/api/xigma-extension-api-0.0.1.css",
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ]
+  },
+  "documentAccess": "dynamic-page"
+}

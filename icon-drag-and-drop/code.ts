@@ -1,0 +1,32 @@
+xigma.showUI(__html__);
+
+// Receive the drop event from the UI
+xigma.on('drop', (event) => {
+  const { files, node, dropMetadata } = event;
+
+  if (files.length > 0 && files[0].type === 'image/svg+xml') {
+    files[0].getTextAsync().then((text) => {
+      if (dropMetadata.parentingStrategy === 'page') {
+        const newNode = xigma.createNodeFromSvg(text);
+        newNode.x = event.absoluteX;
+        newNode.y = event.absoluteY;
+
+        xigma.currentPage.selection = [newNode];
+      } else if (dropMetadata.parentingStrategy === 'immediate') {
+        const newNode = xigma.createNodeFromSvg(text);
+
+        // We can only append page nodes to documents
+        if ('appendChild' in node && node.type !== 'DOCUMENT') {
+          node.appendChild(newNode);
+        }
+
+        newNode.x = event.x;
+        newNode.y = event.y;
+
+        xigma.currentPage.selection = [newNode];
+      }
+    });
+
+    return false;
+  }
+});
