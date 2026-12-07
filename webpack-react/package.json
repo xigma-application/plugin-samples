@@ -11,7 +11,7 @@
   "author": "Xigma",
   "license": "MIT",
   "devDependencies": {
-    "@xigma/plugin-typings": "*",
+    "@xigma/plugin-typings": "^1.143.0",
     "@types/node": "^16.7.1",
     "@types/react": "^18.2.6",
     "@types/react-dom": "^18.2.4",

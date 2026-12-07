@@ -17,8 +17,8 @@
   },
   "homepage": "https://github.com/xigma-application/plugin-samples#readme",
   "devDependencies": {
-    "@xigma/eslint-plugin-xigma-plugins": "github:xigma/eslint-plugin-xigma-plugins",
-    "@xigma/plugin-typings": "https://github.com/xigma-application/plugin-typings.git#dynamic-page-plugin-types",
+    "@xigma/eslint-plugin-xigma-plugins": "^1.0.0",
+    "@xigma/plugin-typings": "^1.143.0",
     "@typescript-eslint/eslint-plugin": "^6.18.1",
     "@typescript-eslint/parser": "^6.18.1",
     "eslint": "^8.56.0",
